@@ -2,7 +2,11 @@ A listing of tools:
 
 ## [Laika Boss](https://github.com/lmco/laikaboss)
 
+Scalable File-Centric Malware Analysis and Intrusion Detection System
 
+FREE, open source framework designed to take files and break them down to look for indications of malware.
+ 
+Laika BOSS is built on popular open source projects such as YARA and ZeroMQ. In turn, the Laika IDS Framework is freely available as open source from the link below. The current collection includes the core framework including many modules and clients for Milter and ICAP. A client for network sensors, such as Suricata, will be available in the future. All functionality is supported at scale and has been running successfully in Lockheed Martin's global network since 2012.
 
 ## [Vortex-IDS](https://github.com/lmco/vortex-ids)
 
